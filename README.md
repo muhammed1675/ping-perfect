@@ -1,1 +1,0 @@
-# PING-PERFECT.COM
