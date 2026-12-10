@@ -26,6 +26,7 @@ interface ContactSectionProps {
   /** Optional URL Zoho redirects to after a successful submission. */
   redirectUrl?: string;
   className?: string;
+  headingAs?: 'h1' | 'h2';
 }
 
 const FIELD =
@@ -42,7 +43,8 @@ export function ContactSection({
   firstNamePlaceholder = 'First name',
   lastNamePlaceholder = 'Last name',
   redirectUrl = '',
-  className = ''
+  className = '',
+  headingAs = 'h2'
 }: ContactSectionProps) {
   const [errors, setErrors] = useState<Record<string, string>>({});
 
@@ -88,7 +90,7 @@ export function ContactSection({
       
 
       <div className="relative mx-auto max-w-shell px-5 py-16 lg:px-8 lg:py-20">
-        <SectionTitle title={heading} subtitle={subheading} tone="dark" />
+        <SectionTitle as={headingAs} title={heading} subtitle={subheading} tone="dark" />
 
         <div className="mt-14 grid items-start gap-12 lg:grid-cols-2 lg:gap-10">
           <ul className="space-y-9 lg:pl-6">

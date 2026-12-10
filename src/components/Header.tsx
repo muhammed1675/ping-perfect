@@ -26,12 +26,6 @@ export function Header() {
   const { pathname } = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // The Coach page nav carries an extra "Blog" link between Gallery and Coach.
-  const items =
-  pathname === '/coach' ?
-  [...NAV.slice(0, 3), { label: 'Blog', to: '#', icon: Info }, ...NAV.slice(3)] :
-  NAV;
-
   // Close the mobile menu whenever the route changes, and lock body scroll while it's open.
   useEffect(() => {
     setMenuOpen(false);
@@ -45,16 +39,6 @@ export function Header() {
   }, [menuOpen]);
 
   const desktopLink = (item: { label: string;to: string; }) =>
-  item.to === '#' ?
-  <a
-    key={item.label}
-    href="#"
-    onClick={(event) => event.preventDefault()}
-    className="link-underline block px-4 py-1 text-sm text-ink/80 transition-colors hover:text-brand">
-    
-      {item.label}
-    </a> :
-
   <NavLink
     key={item.label}
     to={item.to}
@@ -118,7 +102,7 @@ export function Header() {
       <div className="mx-auto hidden max-w-shell px-5 lg:block lg:px-8">
         <nav aria-label="Main" className="bg-cream">
           <ul className="flex items-center justify-center gap-1 overflow-x-auto px-2 py-3.5">
-            {items.map((item) =>
+            {NAV.map((item) =>
             <li key={item.label} className="shrink-0">
                 {desktopLink(item)}
               </li>
@@ -154,9 +138,9 @@ export function Header() {
             
               <nav aria-label="Mobile" className="px-3 py-3">
                 <ul className="flex flex-col gap-1">
-                  {items.map((item, index) => {
+                  {NAV.map((item, index) => {
                   const Icon = item.icon;
-                  const isActive = item.to !== '#' && (item.to === '/' ? pathname === '/' : pathname.startsWith(item.to));
+                  const isActive = (item.to === '/' ? pathname === '/' : pathname.startsWith(item.to));
                   const commonClasses = `group flex items-center gap-3 rounded-xl px-4 py-3.5 text-[15px] font-medium transition-colors ${
                   isActive ? 'bg-brand/10 text-brand' : 'text-ink hover:bg-brand/5 hover:text-brand'}`;
 
@@ -167,23 +151,6 @@ export function Header() {
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ duration: 0.25, delay: 0.04 * index }}>
                       
-                        {item.to === '#' ?
-                      <a
-                        href="#"
-                        onClick={(event) => {
-                          event.preventDefault();
-                          setMenuOpen(false);
-                        }}
-                        className={commonClasses}>
-                        
-                            <Icon className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
-                            <span className="flex-1">{item.label}</span>
-                            <ChevronRight
-                          className="h-4 w-4 shrink-0 text-ink/25 transition-transform group-hover:translate-x-0.5 group-hover:text-brand"
-                          aria-hidden="true" />
-                          
-                          </a> :
-
                       <NavLink to={item.to} end={item.to === '/'} className={commonClasses}>
                             <Icon className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
                             <span className="flex-1">{item.label}</span>
@@ -192,7 +159,6 @@ export function Header() {
                           aria-hidden="true" />
                           
                           </NavLink>
-                      }
                       </motion.li>);
 
                 })}

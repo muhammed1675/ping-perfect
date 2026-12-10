@@ -1,9 +1,7 @@
 import React from 'react';
 import {
   AwardIcon,
-  BookOpenIcon,
   CheckIcon,
-  ClockIcon,
   CloudIcon,
   HeartHandshakeIcon,
   HomeIcon,
@@ -11,7 +9,6 @@ import {
   MonitorPlayIcon,
   PlayIcon,
   UsersIcon,
-  UsersRoundIcon,
   ZapIcon } from
 'lucide-react';
 import { SectionTitle } from '../ui/SectionTitle';
@@ -34,24 +31,11 @@ const FEATURES = [
   pill: { Icon: HeartHandshakeIcon, label: 'Home Friendly' }
 },
 {
-  Icon: UsersRoundIcon,
-  title: 'Virtual Community & Events',
-  description:
-  'Join online tournaments, challenges, and community events to stay connected and motivated from home.',
-  pill: { Icon: UsersIcon, label: 'Stay Connected' }
-},
-{
   Icon: LineChartIcon,
   title: 'Home Progress Tracking',
   description:
   'Receive detailed feedback and track improvement through video analysis and coach reports.',
   pill: { Icon: LineChartIcon, label: 'Track Progress' }
-},
-{
-  Icon: BookOpenIcon,
-  title: 'On-Demand Resources',
-  description: 'Access training videos, drills, and tips anytime, anywhere, right in your home.',
-  pill: { Icon: ClockIcon, label: '24/7 Access' }
 },
 {
   Icon: MonitorPlayIcon,
@@ -81,9 +65,9 @@ export function PlatformFeatures() {
           <div className="rounded-lg border border-ink/[0.07] bg-white p-4 shadow-card">
             <ImagePlaceholder
               ratio="4/3"
-              label="Player reviewing a training plan on a tablet"
+              label="Coach feeding balls to junior players"
               src="/assets/img/professional-table-tennis-coach-dubai.jpg"
-              alt="Player reviewing a training plan on a tablet"
+              alt="Coach feeding balls to junior players during a training session"
               rounded="rounded-md" />
             
 
@@ -145,9 +129,9 @@ export function PlatformFeatures() {
               <AwardIcon className="h-4 w-4" />
             </span>
             <div>
-              <h3 className="text-[13px] font-bold text-ink">Trusted by Home Players Worldwide</h3>
+              <h3 className="text-[13px] font-bold text-ink">Trusted by Home Players in Dubai</h3>
               <p className="mt-1 text-[11px] leading-relaxed text-body">
-                From casual home enthusiasts to competitive players, Ping Perfect brings world-class
+                From casual home enthusiasts to competitive players, Ping Perfect brings professional
                 table tennis coaching to your doorstep.
               </p>
             </div>

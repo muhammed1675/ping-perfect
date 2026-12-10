@@ -47,7 +47,7 @@ export function PageHero({ eyebrow, title, description, actions, checklist = [] 
           </motion.span>
 
           <h1 className="mt-6 text-3xl font-bold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[42px]">
-            <KineticHeading text={title} by="char" delay={0.22} onMount />
+            <KineticHeading text={title} by="word" delay={0.22} onMount />
           </h1>
 
           <motion.p

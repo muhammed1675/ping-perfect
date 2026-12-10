@@ -1,0 +1,25 @@
+{
+  "origin": "https://www.ping-perfect.com",
+  "pages": {
+    "/": {
+      "title": "Home Table Tennis Coaching in Dubai | Ping Perfect",
+      "description": "Private table tennis coaching at your home in Dubai for kids and adults. Structured one-to-one and small-group sessions. Book via WhatsApp or our form."
+    },
+    "/about": {
+      "title": "About Our Home Table Tennis Coaching | Ping Perfect Dubai",
+      "description": "How Ping Perfect coaches table tennis at home in Dubai: personalised plans, technique and footwork training, and progress tracking for all levels."
+    },
+    "/coach": {
+      "title": "Home Table Tennis Coaches in Dubai | Ping Perfect",
+      "description": "Meet Ademola Abiola and Funmilayo Adedosu, the Ping Perfect coaches who teach table tennis to children and adults at home in Dubai."
+    },
+    "/gallery": {
+      "title": "Home Table Tennis Coaching Photos, Dubai | Ping Perfect",
+      "description": "Photos of Ping Perfect home table tennis sessions, junior training and players in action in Dubai."
+    },
+    "/contact": {
+      "title": "Book a Home Table Tennis Coach in Dubai | Ping Perfect",
+      "description": "Book a home table tennis session in Dubai. Contact Ping Perfect by WhatsApp, phone, email or the enquiry form."
+    }
+  }
+}

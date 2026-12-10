@@ -17,7 +17,7 @@ export const COACHES: Coach[] = [
   homeBio:
   'Head Coach at Ping Perfect, leading technical development and training excellence in table tennis programs across Dubai.',
   photoLabel: 'Coach portrait',
-  photoSrc: '/assets/img/ademola-abiola-table-tennis-coach-dubai.png'
+  photoSrc: '/assets/img/ademola-abiola-table-tennis-coach-dubai.webp'
 },
 {
   name: 'Funmilayo Adedosu',

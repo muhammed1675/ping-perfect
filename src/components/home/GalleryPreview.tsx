@@ -11,10 +11,10 @@ const COLUMNS = [
 
 [
 { label: 'Ping Perfect training session', ratio: '4/3', src: '/assets/img/home_table_tennis_coaching_1.jpg' },
-{ label: 'Junior squad drill', ratio: '4/3', src: '/assets/img/home_table_tennis_coaching_2.jpg' }],
+{ label: 'Coach guiding a junior player at home', ratio: '4/3', src: '/assets/img/home_table_tennis_coaching_2.jpg' }],
 
 [
-{ label: 'Match play action', ratio: '4/3', src: '/assets/img/kids-table-tennis-training-dubai.jpg' },
+{ label: 'Coach leading a junior training session', ratio: '4/3', src: '/assets/img/kids-table-tennis-training-dubai.jpg' },
 { label: 'Coach portrait', ratio: '3/4', src: '/assets/img/Coach-Adedosu.jpg' }]];
 
 
@@ -29,7 +29,7 @@ export function GalleryPreview() {
       <div className="mx-auto max-w-shell px-5 lg:px-8">
         <SectionTitle
           title="Gallery"
-          subtitle="Trusted by players, parents, and partners committed to serious development" />
+          subtitle="Trusted by players and parents committed to serious development" />
         
 
         <RevealGroup stagger={0.08} className="mx-auto mt-12 grid max-w-4xl gap-4 sm:grid-cols-3">

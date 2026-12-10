@@ -7,6 +7,8 @@ interface SectionTitleProps {
   subtitle?: string;
   tone?: 'light' | 'dark';
   className?: string;
+  /** Use 'h1' when this is the page's main heading. */
+  as?: 'h1' | 'h2';
 }
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -16,16 +18,16 @@ const EASE = [0.16, 1, 0.3, 1] as const;
  * then a small gray subheading. Animates in — word-by-word title reveal,
  * underline draws in, subtitle fades up — the first time it scrolls into view.
  */
-export function SectionTitle({ title, subtitle, tone = 'light', className = '' }: SectionTitleProps) {
+export function SectionTitle({ title, subtitle, tone = 'light', className = '', as: Heading = 'h2' }: SectionTitleProps) {
   return (
     <div className={`flex flex-col items-center text-center ${className}`}>
-      <h2
+      <Heading
         className={`text-[26px] font-bold tracking-tight sm:text-[32px] ${
         tone === 'dark' ? 'text-white' : 'text-ink'}`
         }>
         
         <KineticHeading text={title} by="word" />
-      </h2>
+      </Heading>
       <motion.span
         aria-hidden="true"
         className={`mt-3 block h-[3px] w-24 origin-left rounded-full bg-brand ${

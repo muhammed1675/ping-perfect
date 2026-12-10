@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  CloudIcon,
   LayersIcon,
   LineChartIcon,
   SettingsIcon,
@@ -33,12 +32,6 @@ const FEATURES = [
   title: 'Home Training Tools',
   description:
   'We recommend and set up the right equipment for your space — from practice nets to rebounders and precision training aids.'
-},
-{
-  Icon: CloudIcon,
-  title: 'Online Coaching Access',
-  description:
-  'Join live virtual sessions or watch training replays anytime for flexible, guided improvement from home.'
 },
 {
   Icon: SettingsIcon,

@@ -13,9 +13,3 @@ export const SITE = {
   year: 2026
 };
 
-export const ECOSYSTEM_LINKS = [
-{ label: 'Ping-Perfect', to: '/' },
-{ label: 'MGRAPHIX', to: 'https://www.mgraphixweb.com.ng/' },
-{ label: 'Inner Court', to: '/inner-court' },
-{ label: 'CoachLab', to: '/coachlab' },
-{ label: 'Academy', to: '/academy' }];

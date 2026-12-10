@@ -5,9 +5,9 @@ export interface Faq {
 
 export const FAQS: Faq[] = [
 {
-  question: 'What is PingPerfect and what do you offer?',
+  question: 'What is Ping Perfect and what do you offer?',
   answer:
-  'PingPerfect is a professional table tennis training and development platform. We provide structured coaching, both professional and personally guided, from private home sessions to competitive training programs for all skill levels.'
+  'Ping Perfect is a home table tennis coaching service in Dubai. Our coaches come to you for structured private, semi-private and family sessions at every skill level.'
 },
 {
   question: 'Do you offer training for beginners?',

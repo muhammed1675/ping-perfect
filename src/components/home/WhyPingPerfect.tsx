@@ -5,7 +5,7 @@ import { SectionTitle } from '../ui/SectionTitle';
 const PRINCIPLES = [
 'Professional coaching standards',
 'Clear development pathways',
-'International exposure & partnerships',
+'Training built around your home and schedule',
 'Long-term athlete-first approach'];
 
 

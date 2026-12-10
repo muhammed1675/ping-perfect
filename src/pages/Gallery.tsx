@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { ArrowRightIcon } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { PageHero } from '../components/PageHero';
-import { Button, PlayLink } from '../components/ui/Button';
+import { Button } from '../components/ui/Button';
 import { SectionTitle } from '../components/ui/SectionTitle';
 import { ImagePlaceholder } from '../components/ui/ImagePlaceholder';
 import { Lightbox } from '../components/ui/Lightbox';
@@ -30,18 +30,17 @@ export function Gallery() {
     <>
       <PageHero
         eyebrow="Ping Perfect Gallery"
-        title="A Glimpse into Our Academy"
-        description="Explore moments from Ping Perfect — our training sessions, tournaments, and community events. See how we nurture talent, build skills, and create a vibrant table tennis environment for all players."
+        title="Inside Our Coaching Sessions"
+        description="Explore moments from Ping Perfect — home training sessions, junior players and our coaches at work."
         actions={
         <>
             <Button to="/coach">
-              View Our Programs
+              Meet Our Coaches
               <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
             </Button>
-            <PlayLink href="#gallery-grid">Watch Our Story</PlayLink>
           </>
         }
-        checklist={['Expert Coaching', 'World-Class Facilities', 'Supportive Community']} />
+        checklist={['Expert Coaching', 'Home Sessions', 'All Ages']} />
       
 
       <section id="gallery-grid" className="w-full bg-cream py-16 lg:py-20">
@@ -121,7 +120,7 @@ export function Gallery() {
         onIndexChange={setLightboxIndex} />
       
 
-      <ContactSection messagePlaceholder="Ask us about sessions, events or photo enquiries" />
+      <ContactSection messagePlaceholder="Ask us about home sessions or photo enquiries" />
     </>);
 
 }

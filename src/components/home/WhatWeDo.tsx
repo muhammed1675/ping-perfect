@@ -4,10 +4,10 @@ import { SectionTitle } from '../ui/SectionTitle';
 import { ASSETS } from '../../data/assets';
 
 const SERVICES = [
-'Private & Semi-Private Coaching',
+'Private & Semi-Private Home Coaching',
 'Junior Development & Competitive Training',
 'Adult Performance Programs',
-'Home/Club & Partner Venue Sessions'];
+'Family & Small-Group Home Sessions'];
 
 
 export function WhatWeDo() {

@@ -60,17 +60,6 @@ export function StatsBar() {
             </div>
           )}
         </dl>
-
-        <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-lg border border-ink/[0.07] bg-white px-4 py-3 text-[11px] text-body">
-          <span className="flex items-center gap-2">
-            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-brand" />
-            Stats updated quarterly
-          </span>
-          <span className="flex items-center gap-2">
-            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-violet-500" />
-            Compared with national standards
-          </span>
-        </div>
       </div>
     </section>);
 

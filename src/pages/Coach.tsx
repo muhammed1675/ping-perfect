@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRightIcon } from 'lucide-react';
 import { PageHero } from '../components/PageHero';
-import { Button, PlayLink } from '../components/ui/Button';
+import { Button } from '../components/ui/Button';
 import { SectionTitle } from '../components/ui/SectionTitle';
 import { ImagePlaceholder } from '../components/ui/ImagePlaceholder';
 import { ContactSection } from '../components/ContactSection';
@@ -13,14 +13,13 @@ export function Coach() {
       <PageHero
         eyebrow="Meet Our Coach"
         title="The Mind Behind Ping Perfect"
-        description="Get to know the driving force behind Ping Perfect Academy — Coach Ademola Abiola. With years of competitive and professional coaching experience, he is committed to developing players of all ages and skill levels through structured training, modern techniques, and disciplined growth."
+        description="Get to know the driving force behind Ping Perfect — Coach Ademola Abiola. With years of competitive and professional coaching experience, he is committed to developing players of all ages and skill levels through structured training, modern techniques, and disciplined growth."
         actions={
         <>
             <Button href="#coach-profiles">
-              View Coaching Programs
+              View Our Coaches
               <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
             </Button>
-            <PlayLink href="#coach-profiles">Watch Coaching Highlights</PlayLink>
           </>
         }
         checklist={['Pro-Level Training', 'Certified Expertise', 'Player-Centered Approach']} />
@@ -54,7 +53,7 @@ export function Coach() {
                   <p className="mt-2 text-[14px] text-ink/80">{coach.fullRole}</p>
                   <p className="mt-3 text-[12px] leading-relaxed text-body">{coach.bio}</p>
                   <Button to="/contact" className="mt-5 w-full">
-                    Read More
+                    Book a Session
                   </Button>
                 </div>
               </article>
