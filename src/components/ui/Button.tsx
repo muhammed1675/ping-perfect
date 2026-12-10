@@ -65,7 +65,10 @@ export function Button({
 
   if (href) {
     return (
-      <a href={href} className={classes}>
+      <a
+        href={href}
+        className={classes}
+        {...(href.startsWith('http') ? { target: '_blank', rel: 'noreferrer' } : {})}>
         {children}
       </a>
     );

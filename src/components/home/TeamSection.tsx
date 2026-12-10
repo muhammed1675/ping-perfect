@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE } from '../../data/site';
 import { UsersIcon } from 'lucide-react';
 import { SectionTitle } from '../ui/SectionTitle';
 import { ImagePlaceholder } from '../ui/ImagePlaceholder';
@@ -56,8 +57,8 @@ export function TeamSection() {
             <p className="mt-1.5 text-[12px] leading-relaxed text-body">
               Ready to start your table tennis journey the right way?
             </p>
-            <Button to="/contact" size="sm" className="mt-4">
-              Register Now
+            <Button href={SITE.bookingUrl} size="sm" className="mt-4">
+              Book on WhatsApp
             </Button>
           </div>
         </div>

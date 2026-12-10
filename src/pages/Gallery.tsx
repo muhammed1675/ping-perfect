@@ -120,7 +120,7 @@ export function Gallery() {
         onIndexChange={setLightboxIndex} />
       
 
-      <ContactSection messagePlaceholder="Ask us about home sessions or photo enquiries" />
+      <ContactSection />
     </>);
 
 }

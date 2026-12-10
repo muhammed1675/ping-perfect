@@ -37,7 +37,7 @@ export function SiteLayout() {
         'Professional coaching built on standards and long-term development.' :
         'Delivering expert coaching and top-notch training.'
         }
-        ctaLabel={isHome ? 'Book Training' : 'Register Now'} />
+        />
       
       <ScrollToTopButton />
     </div>);

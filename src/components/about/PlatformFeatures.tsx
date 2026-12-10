@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE } from '../../data/site';
 import {
   AwardIcon,
   CheckIcon,
@@ -91,7 +92,7 @@ export function PlatformFeatures() {
               )}
             </ul>
 
-            <Button to="/contact" size="sm" className="mt-5">
+            <Button href={SITE.bookingUrl} size="sm" className="mt-5">
               <PlayIcon className="h-3 w-3 fill-current" aria-hidden="true" />
               Start Home Training
             </Button>

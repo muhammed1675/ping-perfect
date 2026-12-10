@@ -3,7 +3,7 @@
   "pages": {
     "/": {
       "title": "Home Table Tennis Coaching in Dubai | Ping Perfect",
-      "description": "Private table tennis coaching at your home in Dubai for kids and adults. Structured one-to-one and small-group sessions. Book via WhatsApp or our form."
+      "description": "Private table tennis coaching at your home in Dubai for kids and adults. Structured one-to-one and small-group sessions. Book on WhatsApp."
     },
     "/about": {
       "title": "About Our Home Table Tennis Coaching | Ping Perfect Dubai",
@@ -19,7 +19,7 @@
     },
     "/contact": {
       "title": "Book a Home Table Tennis Coach in Dubai | Ping Perfect",
-      "description": "Book a home table tennis session in Dubai. Contact Ping Perfect by WhatsApp, phone, email or the enquiry form."
+      "description": "Book a home table tennis session in Dubai. Contact Ping Perfect on WhatsApp, by phone or by email."
     }
   }
 }

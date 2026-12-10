@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE } from '../data/site';
 import { ArrowRightIcon } from 'lucide-react';
 import { PageHero } from '../components/PageHero';
 import { Button } from '../components/ui/Button';
@@ -52,7 +53,7 @@ export function Coach() {
                   <h3 className="text-[13px] font-semibold text-brand">{coach.name}</h3>
                   <p className="mt-2 text-[14px] text-ink/80">{coach.fullRole}</p>
                   <p className="mt-3 text-[12px] leading-relaxed text-body">{coach.bio}</p>
-                  <Button to="/contact" className="mt-5 w-full">
+                  <Button href={SITE.bookingUrl} className="mt-5 w-full">
                     Book a Session
                   </Button>
                 </div>
@@ -62,7 +63,7 @@ export function Coach() {
         </div>
       </section>
 
-      <ContactSection messagePlaceholder="Which coach or programme are you interested in?" />
+      <ContactSection />
     </>);
 
 }

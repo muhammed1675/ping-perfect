@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE } from '../../data/site';
 import { ArrowRightIcon, CalendarCheckIcon, SparklesIcon, TargetIcon } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { SectionTitle } from '../ui/SectionTitle';
@@ -58,7 +59,7 @@ export function AboutStory() {
           </div>
 
           <div className="mt-7 flex flex-wrap items-center gap-5">
-            <Button to="/contact">
+            <Button href={SITE.bookingUrl}>
               <CalendarCheckIcon className="h-4 w-4" aria-hidden="true" />
               Book Your Home Session
             </Button>

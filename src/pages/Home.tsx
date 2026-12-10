@@ -1,4 +1,5 @@
 import React from 'react';
+import { SITE } from '../data/site';
 import { ArrowRightIcon } from 'lucide-react';
 import { PageHero } from '../components/PageHero';
 import { Button } from '../components/ui/Button';
@@ -18,7 +19,7 @@ export function Home() {
         description="Private coaching for children and adults, in your own space. Every program builds sound technique through disciplined training, consistency and a clear long-term pathway."
         actions={
         <>
-            <Button to="/contact">
+            <Button href={SITE.bookingUrl}>
               Book a Home Session
               <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
             </Button>
@@ -31,9 +32,7 @@ export function Home() {
       <FaqSection />
       <TeamSection />
       <ContactSection
-        subheading="Ready to start your table tennis journey the right way?"
-        formTitle="Book a Home Session"
-        messagePlaceholder="Tell us about the player, level and preferred training days" />
+        subheading="Ready to start your table tennis journey the right way?" />
       
     </>);
 

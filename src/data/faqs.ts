@@ -17,5 +17,5 @@ export const FAQS: Faq[] = [
 {
   question: 'How can I register for coaching sessions?',
   answer:
-  'Send us a message through the contact form, WhatsApp or email with your location, preferred days and the player’s level. We confirm coach availability, agree a session block and share the schedule.'
+  'Message us on WhatsApp with your location, preferred days and the player’s level. We confirm coach availability, agree a session block and share the schedule.'
 }];

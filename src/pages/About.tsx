@@ -35,9 +35,7 @@ export function About() {
       <ExpertiseSection />
       <PlatformFeatures />
       <FaqSection background="cream" />
-      <ContactSection
-        formTitle="Get in Touch With Us"
-        messagePlaceholder="Tell us what you'd like to know about our coaching" />
+      <ContactSection />
     </>);
 
 }

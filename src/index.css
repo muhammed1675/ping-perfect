@@ -39,11 +39,6 @@ nav, .font-nav {
     transparent 12px
   );
 }
-/* Green glow outline around the contact form card */
-.form-glow {
-  box-shadow: 0 0 0 1px rgba(57, 181, 74, 0.7), 0 0 26px 2px rgba(57, 181, 74, 0.35),
-    0 0 70px 10px rgba(57, 181, 74, 0.12);
-}
 
 /* --- Apple-style typography + motion ------------------------------------ */
 /* Optical sizing + tighter tracking on large type, the way Apple sets SF Pro Display */
